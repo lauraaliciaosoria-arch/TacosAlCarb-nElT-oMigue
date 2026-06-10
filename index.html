@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Tío Migue - Inicio</title>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600;800&family=Playfair+Display:wght@700;900&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">El Tío Migue</a>
+            <button class="nav-toggle" id="navToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="pages/historia.html" class="nav-link">Historia</a></li>
+                <li><a href="pages/menu.html" class="nav-link">Menú</a></li>
+                <li><a href="pages/promociones.html" class="nav-link">Promociones</a></li>
+                <li><a href="pages/contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="hero-bg-collage">
+            <!-- IMAGEN 1: foto del asador / negocio en acción → guárdala como img/portada-1.jpg -->
+            <div class="collage-item">
+                <img src="img/portada-1.jpg" alt="El Tío Migue - Asador">
+            </div>
+            <!-- IMAGEN 2: foto de tacos al carbón → guárdala como img/portada-2.jpg -->
+            <div class="collage-item">
+                <img src="img/portada-2.jpg" alt="Tacos al Carbón">
+            </div>
+            <!-- IMAGEN 3: foto de volcanes u otro platillo → guárdala como img/portada-3.jpg -->
+            <div class="collage-item">
+                <img src="img/portada-3.jpg" alt="Volcanes">
+            </div>
+            <!-- IMAGEN 4: foto de bebidas o salsas → guárdala como img/portada-4.jpg -->
+            <div class="collage-item">
+                <img src="img/portada-4.jpg" alt="Bebidas">
+            </div>
+        </div>
+        <div class="hero-content">
+            <img src="img/LOGO.OFI.jpg" alt="Logo El Tío Migue" class="hero-logo" id="heroLogo">
+            <h1 class="main-title">EL TÍO MIGUE</h1>
+            <h2 class="sub-title">Tacos al Carbón</h2>
+            <p class="slogan">"Carbón encendido, sabor prendido"</p>
+            <br>
+            <a href="pages/menu.html" class="btn-primary">Ver Nuestro Menú</a>
+        </div>
+    </section>
+
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 El Tío Migue - Tacos al Carbón. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Elementos Flotantes (Llamada y Carrito) -->
+    <div class="floating-container">
+        <button id="openCartBtn" class="floating-btn" title="Ver Apuntes">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+        </button>
+        <a href="tel:+3881132387" class="floating-btn pulse-btn" title="Llamar para Pedir">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        </a>
+    </div>
+
+    <!-- Modal Carrito de Apuntes -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-header">
+            <h3>Tus Apuntes</h3>
+            <button id="closeCartBtn" class="cart-close">✕</button>
+        </div>
+        <div id="cartBody" class="cart-body">
+            <!-- Los items agregados aparecerán aquí -->
+        </div>
+        <div class="cart-footer">
+            <a href="tel:+3881132387" class="btn-primary" style="width: 100%;">Llamar y Pedir</a>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

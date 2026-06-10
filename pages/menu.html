@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - El Tío Migue</title>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600;800&family=Playfair+Display:wght@700;900&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="page-body">
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">El Tío Migue</a>
+            <button class="nav-toggle" id="navToggle">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Inicio</a></li>
+                <li><a href="historia.html" class="nav-link">Historia</a></li>
+                <li><a href="menu.html" class="nav-link">Menú</a></li>
+                <li><a href="promociones.html" class="nav-link">Promociones</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section p-bg top-spaced">
+        <div class="container">
+            <h2 class="section-title">Nuestro Menú</h2>
+
+            <!-- Selector de Categorías -->
+            <div class="categoria-tabs">
+                <button class="tab-btn filter-card active" data-filter="comida">
+                    <img src="../img/cat-comida.jpg" alt="Comida" class="tab-img">
+                    <span>Comida</span>
+                </button>
+                <button class="tab-btn filter-card" data-filter="salsas">
+                    <img src="../img/cat-salsas.jpg" alt="Salsas" class="tab-img">
+                    <span>Salsas</span>
+                </button>
+                <button class="tab-btn filter-card" data-filter="bebidas">
+                    <img src="../img/cat-bebidas.jpg" alt="Bebidas" class="tab-img">
+                    <span>Bebidas</span>
+                </button>
+                <button class="tab-btn filter-card" data-filter="extras">
+                    <img src="../img/cat-extras.jpg" alt="Extras" class="tab-img">
+                    <span>Extras</span>
+                </button>
+            </div>
+
+            <div class="menu-grid">
+
+                <!-- ===== COMIDA ===== -->
+                <div class="menu-category" data-category="comida">
+                    <div class="items-list">
+
+                        <div class="menu-item">
+                            <img src="../img/tacos.jpg" alt="Tacos" class="item-img">
+                            <div class="item-info">
+                                <h4>Tacos</h4>
+                                <p>Carne a elección: arrachera, diezmillo o chorizo.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Tacos" data-has-meat="true">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/volcanes.jpg" alt="Volcanes" class="item-img">
+                            <div class="item-info">
+                                <h4>Volcanes</h4>
+                                <p>Carne a elección: arrachera, diezmillo o chorizo.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Volcanes" data-has-meat="true">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/quesadillas.jpg" alt="Quesadillas" class="item-img">
+                            <div class="item-info">
+                                <h4>Quesadillas</h4>
+                                <p>Carne a elección: arrachera, diezmillo o chorizo.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Quesadillas" data-has-meat="true">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/papas.jpg" alt="Papas con Carne" class="item-img">
+                            <div class="item-info">
+                                <h4>Papas con Carne</h4>
+                                <p>Carne a elección: arrachera, diezmillo o chorizo.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Papas con Carne" data-has-meat="true">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/arrieros.jpg" alt="Arrieros" class="item-img">
+                            <div class="item-info">
+                                <h4>Arrieros</h4>
+                                <p>Contiene todas las carnes: arrachera, diezmillo y chorizo.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Arrieros">Anotar</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ===== SALSAS ===== -->
+                <div class="menu-category" data-category="salsas" style="display:none;">
+                    <div class="items-list">
+
+                        <div class="menu-item">
+                            <img src="../img/salsa-verde.jpg" alt="Salsa Verde" class="item-img">
+                            <div class="item-info">
+                                <h4>Verde</h4>
+                                <p>Fresca y suave. Sin picante.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Salsa Verde">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/guacamole.jpg" alt="Guacamole" class="item-img">
+                            <div class="item-info">
+                                <h4>Guacamole</h4>
+                                <p>Cremoso y natural. Sin picante.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Guacamole">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/salsa-mexicana.jpg" alt="Salsa Mexicana" class="item-img">
+                            <div class="item-info">
+                                <h4>Mexicana</h4>
+                                <p>Con jitomate, cebolla y chile verde.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Salsa Mexicana">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/salsa-tatemada.jpg" alt="Salsa Tatemada" class="item-img">
+                            <div class="item-info">
+                                <h4>Tatemada</h4>
+                                <p>Asada al carbón, sabor ahumado.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Salsa Tatemada">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/salsa-arbol.jpg" alt="Salsa Chile de Árbol" class="item-img">
+                            <div class="item-info">
+                                <h4>Chile de Árbol</h4>
+                                <p>Picante tradicional y sabroso.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Salsa Chile de Árbol">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/salsa-habanero.jpg" alt="Salsa Habanero" class="item-img">
+                            <div class="item-info">
+                                <h4>Habanero</h4>
+                                <p>Para los más valientes. Picor extremo.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Salsa Habanero">Anotar</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ===== BEBIDAS ===== -->
+                <div class="menu-category" data-category="bebidas" style="display:none;">
+                    <div class="items-list">
+
+                        <div class="menu-item">
+                            <img src="../img/aguas-frescas.jpg" alt="Aguas Frescas" class="item-img">
+                            <div class="item-info">
+                                <h4>Aguas Frescas</h4>
+                                <p>El sabor varía según el día.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Agua Fresca" data-has-size="true">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/refresco.jpg" alt="Refresco Taparrosca" class="item-img">
+                            <div class="item-info">
+                                <h4>Refresco Taparrosca</h4>
+                                <p>Frío y refrescante.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Refresco Taparrosca">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/fuze-tea.jpg" alt="Fuze Tea" class="item-img">
+                            <div class="item-info">
+                                <h4>Fuze Tea</h4>
+                                <p>Té helado con sabor frutal.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Fuze Tea">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/agua-mineral.jpg" alt="Agua Mineral" class="item-img">
+                            <div class="item-info">
+                                <h4>Agua Mineral</h4>
+                                <p>Gasificada y bien fría.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Agua Mineral">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/suero.jpg" alt="Suero" class="item-img">
+                            <div class="item-info">
+                                <h4>Suero</h4>
+                                <p>Para reponer energías.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Suero">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/agua-embotellada.jpg" alt="Agua Embotellada" class="item-img">
+                            <div class="item-info">
+                                <h4>Agua Embotellada</h4>
+                                <p>Natural y pura.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Agua Embotellada">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/cafe.jpg" alt="Café" class="item-img">
+                            <div class="item-info">
+                                <h4>Café</h4>
+                                <p>Caliente y recién hecho.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Café">Anotar</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ===== EXTRAS ===== -->
+                <div class="menu-category" data-category="extras" style="display:none;">
+                    <div class="items-list">
+
+                        <div class="menu-item">
+                            <img src="../img/tortilla.jpg" alt="Tortilla" class="item-img">
+                            <div class="item-info">
+                                <h4>Tortilla</h4>
+                                <p>Orden extra de tortillas.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Tortilla Extra">Anotar</button>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="../img/doradita.jpg" alt="Doradita" class="item-img">
+                            <div class="item-info">
+                                <h4>Doradita</h4>
+                                <p>Tostadita especial.</p>
+                                <button class="btn-add-cart add-to-cart" data-name="Doradita Extra">Anotar</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div><!-- /menu-grid -->
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 El Tío Migue - Tacos al Carbón. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Elementos Flotantes (Llamada y Carrito) -->
+    <div class="floating-container">
+        <button id="openCartBtn" class="floating-btn" title="Ver Apuntes">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+        </button>
+        <a href="tel:+3881132387" class="floating-btn pulse-btn" title="Llamar para Pedir">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        </a>
+    </div>
+
+    <!-- Modal Carrito de Apuntes -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-header">
+            <h3>Tus Apuntes</h3>
+            <button id="closeCartBtn" class="cart-close">✕</button>
+        </div>
+        <div id="cartBody" class="cart-body">
+            <!-- Los items agregados aparecerán aquí -->
+        </div>
+        <div class="cart-footer">
+            <a href="tel:+3881132387" class="btn-primary" style="width: 100%;">Llamar y Pedir</a>
+        </div>
+    </div>
+
+    <!-- Modal Opciones de Apunte -->
+    <div id="optionsModal" class="cart-modal" style="z-index:10001; padding: 2rem; justify-content: center;">
+        <h3 id="optionsTitle" style="color:var(--orange-bg); margin-bottom: 1.5rem; font-size:1.8rem; text-align:center;">Detalles</h3>
+        <input type="hidden" id="optionsItemName">
+        
+        <div style="margin-bottom: 1.5rem;">
+            <label style="display:block; margin-bottom: 0.5rem; font-size:1.2rem;">Cantidad:</label>
+            <input type="number" id="itemQuantity" value="1" min="1" style="width:100%; padding:0.8rem; font-size:1.2rem; border-radius:8px; border:2px solid var(--orange-bg); background:#111; color:#fff; text-align:center;">
+        </div>
+
+        <div id="meatOptionsGroup" style="margin-bottom: 2.5rem; display:none;">
+            <label style="display:block; margin-bottom: 0.5rem; font-size:1.2rem;">¿De qué serían?</label>
+            <select id="itemMeat" style="width:100%; padding:0.8rem; font-size:1.2rem; border-radius:8px; border:2px solid var(--orange-bg); background:#111; color:#fff;">
+                <option value="">(Selecciona una opción)</option>
+                <option value="Mixto (Surtido)">Mixto (Surtido)</option>
+                <option value="Arrachera">Arrachera</option>
+                <option value="Diezmillo">Diezmillo</option>
+                <option value="Chorizo">Chorizo</option>
+                <option value="Arrieros (Todas)">Combinado (Arrieros)</option>
+            </select>
+        </div>
+
+        <div id="sizeOptionsGroup" style="margin-bottom: 2.5rem; display:none;">
+            <label style="display:block; margin-bottom: 0.5rem; font-size:1.2rem;">Tamaño:</label>
+            <select id="itemSize" style="width:100%; padding:0.8rem; font-size:1.2rem; border-radius:8px; border:2px solid var(--orange-bg); background:#111; color:#fff;">
+                <option value="">(Selecciona tamaño)</option>
+                <option value="Chica">Chica</option>
+                <option value="Grande">Grande</option>
+            </select>
+        </div>
+
+        <div style="display:flex; gap:1rem;">
+            <button id="cancelOptionsBtn" class="btn-secondary" style="flex:1;">Cancelar</button>
+            <button id="confirmOptionsBtn" class="btn-primary" style="flex:1;">Confirmar</button>
+        </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
